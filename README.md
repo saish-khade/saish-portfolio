@@ -2,6 +2,8 @@
 
 A responsive, frontend-only portfolio built with Angular 22 and Tailwind CSS v4. The home page presents Saish's frontend experience, skills, projects, education, and contact details. Its hero includes an interactive UI preview that demonstrates responsive layouts and light/dark themes.
 
+🌐 **Live URL**: [https://saish-eportfolio.netlify.app/](https://saish-eportfolio.netlify.app/)
+
 ## Run locally
 
 Use a supported Node.js version from `package.json`'s `engines` field. Install dependencies once, then start the development server:

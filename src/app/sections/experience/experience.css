@@ -1,0 +1,6 @@
+.timeline { position: relative; border-left: 1px solid #48665a; padding-left: 1.6rem; }
+.timeline::before { content: ""; position: absolute; left: -.28rem; top: .4rem; width: .5rem; height: .5rem; border-radius: 50%; background: var(--color-accent); }
+.timeline .lead { margin-block: .6rem 1.25rem; }
+.work-list { padding-left: 1.1rem; list-style: disc; color: var(--color-muted); }
+.work-list li + li { margin-top: .65rem; }
+.work-list li::marker { color: var(--color-accent); }

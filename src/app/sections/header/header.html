@@ -1,0 +1,29 @@
+<header id="header" tabindex="-1" class="site-header border-b border-line">
+  <div class="shell flex h-18 items-center justify-between gap-4">
+    <a routerLink="/" fragment="hero" class="brand inline-flex items-center gap-3" (click)="open.set(false)" [attr.aria-label]="profile.name + ', home'">
+      <img src="favicon.svg" alt="" width="34" height="34">
+      <span>{{ profile.wordmark }}</span>
+    </a>
+    <nav aria-label="Primary" class="hidden items-center gap-4 md:flex lg:gap-8">
+      @for (link of links; track link.anchor) {
+        <a routerLink="/" [fragment]="link.anchor" class="nav-link" [class.is-active]="activeAnchor() === link.anchor">{{ link.label }}</a>
+      }
+    </nav>
+    <div class="flex items-center gap-2">
+      <button type="button" class="theme-toggle-btn" (click)="toggleTheme()" [attr.aria-label]="isDark() ? 'Switch to light mode' : 'Switch to dark mode'">
+        <app-icon [name]="isDark() ? 'sun' : 'moon'" />
+      </button>
+      <a routerLink="/" fragment="contact" (click)="open.set(false)" class="button button-small"><app-icon name="mail" /> Let’s talk</a>
+      <button #toggle type="button" class="menu-toggle md:hidden" (click)="open.update(v => !v)" [attr.aria-label]="open() ? 'Close menu' : 'Open menu'" [attr.aria-expanded]="open()" aria-controls="mobile-nav">
+        <app-icon [name]="open() ? 'close' : 'menu'" />
+      </button>
+    </div>
+  </div>
+  @if (open()) {
+    <nav id="mobile-nav" aria-label="Mobile" class="mobile-nav md:hidden">
+      @for (link of links; track link.anchor) {
+        <a routerLink="/" [fragment]="link.anchor" (click)="open.set(false)">{{ link.label }}</a>
+      }
+    </nav>
+  }
+</header>

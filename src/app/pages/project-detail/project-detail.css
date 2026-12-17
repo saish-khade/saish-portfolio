@@ -1,0 +1,10 @@
+.detail { max-width: 64rem; padding-block: 2rem 5rem; }
+.detail header { padding-block: clamp(2rem, 4vw, 4rem) 2rem; }
+h1 { font-size: clamp(2.65rem, 6vw, 5rem); letter-spacing: -.065em; }
+.detail-summary { max-width: 60ch; margin: 1rem 0 1.25rem; color: var(--color-muted); font-size: 1.125rem; }
+.detail-cover { margin-bottom: 2rem; }
+.detail-cover img { width: 100%; border-radius: .65rem; border: 1px solid var(--color-line); }
+figcaption { padding-top: .4rem; color: var(--color-muted); font-family: var(--font-mono); font-size: .75rem; }
+.detail-row { border-top: 1px solid var(--color-line); padding-block: 2rem; display: grid; gap: 1rem; }
+.detail-row h2 { font-size: clamp(1.5rem, 2.5vw, 2.2rem); }
+@media (min-width: 48rem) { .detail-row { grid-template-columns: 1fr 2fr; gap: 2rem; } }

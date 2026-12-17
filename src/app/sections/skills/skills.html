@@ -1,0 +1,11 @@
+<section class="section shell ruled" id="skills" tabindex="-1" aria-labelledby="skills-title">
+  <div class="section-heading"><h2 id="skills-title">Technical skills<span class="text-accent">.</span></h2></div>
+  <div class="grid gap-7 md:grid-cols-3">
+    @for (group of groups; track group.name) {
+      <div class="skill-group">
+        <h3 class="flex items-center gap-3"><app-icon [name]="group.icon" />{{ group.name }}</h3>
+        <ul class="tags">@for (skill of group.skills; track skill) { <li>{{ skill }}</li> }</ul>
+      </div>
+    }
+  </div>
+</section>

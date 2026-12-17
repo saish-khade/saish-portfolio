@@ -1,0 +1,7 @@
+<section class="section shell ruled section-split" id="about" tabindex="-1" aria-labelledby="about-title">
+  <div><p class="eyebrow">About me</p><h2 id="about-title">{{ profile.aboutTitle }}</h2></div>
+  <div class="prose-flow">
+    <p class="lead">I’m {{ profile.name }}, a frontend developer with {{ profile.experienceYears }} years of experience.</p>
+    @for (paragraph of profile.about; track paragraph) { <p>{{ paragraph }}</p> }
+  </div>
+</section>

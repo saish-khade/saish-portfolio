@@ -1,0 +1,20 @@
+<article class="detail shell">
+  <a routerLink="/" fragment="projects" class="text-link">Back to selected work</a>
+  <header>
+    <p class="eyebrow">{{ project().category }} / Case study</p>
+    <h1>{{ project().title }}<span class="text-accent">.</span></h1>
+    <p class="detail-summary">{{ project().summary }}</p>
+    <ul class="tags" aria-label="Technologies">@for (tag of project().tags; track tag) { <li>{{ tag }}</li> }</ul>
+  </header>
+  <figure class="detail-cover"><img [src]="project().artwork" [alt]="project().artworkAlt" width="680" height="340"><figcaption>Original project illustration</figcaption></figure>
+  @for (section of project().sections; track section.heading) {
+    <section class="detail-row">
+      <h2>{{ section.heading }}</h2>
+      <div class="prose-flow">@for (paragraph of section.paragraphs; track paragraph) { <p>{{ paragraph }}</p> }</div>
+    </section>
+  }
+  <div class="flex flex-wrap gap-3 pt-8">
+    <a routerLink="/" fragment="projects" class="button">All case studies</a>
+    @if (project().verifiedLink; as link) { <a class="button button-primary" [href]="link.url">{{ link.label }}</a> }
+  </div>
+</article>

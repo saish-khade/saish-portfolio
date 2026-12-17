@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Saish Khade — SDE Frontend Resume</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root { color-scheme: light; }
+    body { font-family: "Inter", "Segoe UI", Arial, sans-serif; color: #111827; background: #ffffff; line-height: 1.5; margin: 0; padding: 2.5rem; }
+    .resume-container { max-width: 50rem; margin: 0 auto; background: #ffffff; }
+    header { border-bottom: 2px solid #0d9488; padding-bottom: 1.25rem; margin-bottom: 1.5rem; }
+    h1 { font-size: 2.25rem; font-weight: 700; margin: 0 0 0.25rem 0; color: #0f172a; }
+    .role { font-size: 1.15rem; font-weight: 600; color: #0d9488; margin: 0 0 0.75rem 0; }
+    .contact-info { display: flex; flex-wrap: wrap; gap: 1rem; font-size: 0.9rem; color: #475569; }
+    .contact-info a { color: #0d9488; text-decoration: none; }
+    section { margin-bottom: 1.5rem; }
+    h2 { font-size: 1.2rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #0f172a; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.35rem; margin-bottom: 0.85rem; }
+    p { margin: 0 0 0.75rem 0; font-size: 0.95rem; color: #334155; }
+    .job-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.25rem; }
+    .job-title { font-weight: 600; font-size: 1rem; color: #0f172a; }
+    .job-meta { font-size: 0.9rem; color: #64748b; font-weight: 500; }
+    ul { margin: 0.5rem 0 0.75rem 1.25rem; padding: 0; }
+    li { margin-bottom: 0.4rem; font-size: 0.92rem; color: #334155; }
+    .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
+    .skill-category strong { color: #0f172a; }
+    .print-btn { position: fixed; top: 1.5rem; right: 1.5rem; background: #0d9488; color: #ffffff; border: none; padding: 0.6rem 1.2rem; border-radius: 0.5rem; font-weight: 600; cursor: pointer; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); }
+    .print-btn:hover { background: #0f766e; }
+    @media print { .print-btn { display: none; } body { padding: 0; } }
+  </style>
+</head>
+<body>
+  <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+  <div class="resume-container">
+    <header>
+      <h1>Saish Khade</h1>
+      <p class="role">Software Development Engineer – Frontend (4.4+ Years Experience)</p>
+      <div class="contact-info">
+        <span>Navi Mumbai, Maharashtra</span>
+        <span>•</span>
+        <a href="mailto:saishkhade@gmail.com">saishkhade@gmail.com</a>
+        <span>•</span>
+        <a href="https://linkedin.com/in/saish-khade/">LinkedIn</a>
+        <span>•</span>
+        <a href="https://github.com/saish-khade">GitHub</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>Results-driven Software Development Engineer with **4.4+ years of professional experience** specializing in enterprise-grade frontend engineering, Angular, TypeScript, and NestJS backends. Proven track record at Reliance Jio building scalable cloud workspace portals, modernizing legacy enterprise modules to JDS 2.0 standards, and integrating robust REST APIs across cross-functional Agile teams.</p>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+      <div class="job-header">
+        <span class="job-title">Software Development Engineer – Frontend</span>
+        <span class="job-meta">Reliance Jio • Navi Mumbai | 2022 – Present</span>
+      </div>
+      <ul>
+        <li>Architected and developed enterprise-grade dashboards and reusable component libraries in Angular and TypeScript for <strong>Jio CloudXP</strong>, streamlining hybrid and multi-cloud infrastructure provisioning and monitoring.</li>
+        <li>Spearheaded the UI modernization and migration of legacy enterprise modules to JDS 2.0 design system standards, establishing consistent interaction patterns across cloud operational workflows.</li>
+        <li>Developed robust Backend-for-Frontend (BFF) APIs in NestJS, seamlessly connecting Angular client applications to Java/Spring Boot microservices and Oracle DB backends via REST.</li>
+        <li>Collaborated closely with UX designers, backend engineers, and product managers across 5+ cross-functional Agile teams to deliver high-availability cloud automation tools.</li>
+        <li>Optimized frontend rendering performance, state management, and component reusability, significantly improving operational efficiency for cloud administrators.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Key Projects</h2>
+      <div class="job-header">
+        <span class="job-title">Jio CloudXP — Enterprise Multi-Cloud Platform</span>
+        <span class="job-meta">Angular, NestJS, Spring Boot, Oracle DB</span>
+      </div>
+      <p>Unified workspace for provisioning, automating, and monitoring hybrid and multi-cloud infrastructure. Built reusable Angular UI components, NestJS BFF services, and automated cloud subscription dashboards.</p>
+
+      <div class="job-header" style="margin-top: 1rem;">
+        <span class="job-title">Full-Stack Food Delivery Application</span>
+        <span class="job-meta">React / Vite, Redux Toolkit, NestJS, PostgreSQL</span>
+      </div>
+      <p>Responsive storefront backed by a NestJS REST API with JWT authentication, TypeORM data modeling, infinite catalog scrolling, and Redux Toolkit state management.</p>
+    </section>
+
+    <section>
+      <h2>Skills & Expertise</h2>
+      <div class="skills-grid">
+        <div><strong>Frontend:</strong> Angular (12–22), TypeScript, React, Vite, Redux Toolkit, Tailwind CSS, HTML5, CSS3/SCSS</div>
+        <div><strong>Backend & Database:</strong> Node.js, NestJS, Java, Spring Boot, PostgreSQL, Oracle DB, TypeORM, REST APIs</div>
+        <div><strong>Tools & Methods:</strong> Git, Azure DevOps, Figma, Agile/Scrum, Performance Optimization, Responsive Design</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="job-header">
+        <span class="job-title">B.E. in Information Technology</span>
+        <span class="job-meta">Vidyalankar Institute of Technology, University of Mumbai | 2018 – 2022</span>
+      </div>
+      <p>CGPA: 9.27 / 10</p>
+    </section>
+  </div>
+</body>
+</html>

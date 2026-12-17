@@ -1,0 +1,88 @@
+﻿<section id="hero" tabindex="-1" aria-labelledby="hero-title" class="shell">
+  <div class="hero-layout grid items-start gap-4 md:grid-cols-2">
+    <div class="hero-copy">
+      <p class="location inline-flex items-center gap-2"><app-icon name="pin" /> {{ profile.location }}</p>
+      <h1 id="hero-title">{{ profile.name }}<span class="text-accent">.</span></h1>
+      <p class="hero-role">{{ profile.role }}</p>
+      <p class="hero-intro">{{ profile.introduction }}</p>
+      <div class="flex flex-wrap gap-3">
+        <a routerLink="/" fragment="projects" class="button button-primary"><app-icon name="layers" /> View my work</a>
+        <a routerLink="/" fragment="contact" class="button"><app-icon name="mail" /> Get in touch</a>
+      </div>
+    </div>
+    <figure class="interface-lab" aria-labelledby="interface-lab-title">
+      <figcaption class="interface-lab-heading">
+        <div>
+          <p class="eyebrow">Frontend playground</p>
+          <h2 id="interface-lab-title">Interfaces that adapt<span class="text-accent">.</span></h2>
+          <p class="lab-subtitle">Responsive CSS, thoughtful UI, and Angular-powered controls.</p>
+        </div>
+        <span class="lab-caption">Try the controls</span>
+      </figcaption>
+      <ul class="skill-tags" aria-label="Frontend skills shown in this preview">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Angular</li><li>React</li>
+      </ul>
+      <div class="preview-controls">
+        <div class="device-picker" role="group" aria-label="Preview screen size">
+          @for (device of devices; track device.id) {
+            <button type="button" [attr.aria-pressed]="previewSize() === device.id"
+              (click)="previewSize.set(device.id)">{{ device.label }}</button>
+          }
+        </div>
+        <button class="theme-toggle" type="button" [attr.aria-pressed]="isGlobalLight()"
+          [attr.aria-label]="isGlobalLight() ? 'Switch preview to dark theme' : 'Switch preview to light theme'"
+          (click)="isGlobalLight.set(!isGlobalLight())">{{ isGlobalLight() ? 'Light' : 'Dark' }}</button>
+      </div>
+      <div class="preview-canvas" aria-hidden="true">
+        <div class="preview-shell" [class.device-tablet]="previewSize() === 'tablet'"
+          [class.device-mobile]="previewSize() === 'mobile'" [class.theme-light]="isGlobalLight()">
+          <div class="preview-topbar">
+            <span class="preview-brand"><span class="brand-mark">S</span> studio</span>
+            <span class="preview-workspace">MY WORKSPACE</span>
+            <span class="preview-avatar" aria-hidden="true">SK</span>
+          </div>
+          <div class="preview-layout">
+            <nav class="preview-sidebar" aria-label="Preview navigation">
+              <span class="sidebar-label">WORKSPACE</span>
+              <span class="sidebar-link is-current">Overview</span>
+              <span class="sidebar-link">Projects</span>
+              <span class="sidebar-link">Activity</span>
+            </nav>
+            <div class="preview-content">
+              <div class="preview-welcome">
+                <div>
+                  <span class="preview-kicker">MONDAY, 9:41 AM</span>
+                  <h3>Good ideas, in progress.</h3>
+                  <p>A little space to make things better.</p>
+                </div>
+                <span class="preview-new-button"><span aria-hidden="true">+</span> New project</span>
+              </div>
+              <div class="preview-stats" aria-hidden="true">
+                <div class="preview-stat"><span>Active projects</span><strong>08</strong><i>â†— 2 this month</i></div>
+                <div class="preview-stat"><span>Focus time</span><strong>24.5 h</strong><i>â†— 12% this week</i></div>
+                <div class="preview-stat preview-stat-accent"><span>Design tokens</span><strong>32</strong><i>Across 4 themes</i></div>
+              </div>
+              <div class="preview-section-heading"><strong>Recent work</strong><span>View all&nbsp; â†—</span></div>
+              <div class="preview-projects" aria-hidden="true">
+                <article class="preview-project project-lilac"><span class="project-art"><i></i><i></i><i></i></span><span>INTERFACE DESIGN</span><strong>Field notes</strong></article>
+                <article class="preview-project project-orange"><span class="project-art"><i></i><i></i><i></i></span><span>DESIGN SYSTEM</span><strong>Common ground</strong></article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="preview-note" aria-live="polite">
+        <span class="preview-status-dot" aria-hidden="true"></span>
+        {{ previewDescription }}
+      </p>
+    </figure>
+  </div>
+  <dl class="impact grid grid-cols-2 md:grid-cols-4" aria-label="Impact at Reliance Jio">
+    @for (metric of metrics; track metric.label) {
+      <div class="metric">
+        <dt>{{ metric.label }}</dt>
+        <dd>{{ metric.value }}<span>+</span></dd>
+      </div>
+    }
+  </dl>
+</section>

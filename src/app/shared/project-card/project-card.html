@@ -1,0 +1,14 @@
+<article class="project-card">
+  <a class="project-link" [routerLink]="['/projects', project().slug]" [attr.aria-label]="'Read case study for ' + project().title">
+    <div class="art-frame"><img [src]="project().artwork" [alt]="project().artworkAlt" width="680" height="340" loading="lazy"></div>
+    <div class="card-copy">
+      <p class="eyebrow">{{ project().category }}</p>
+      <h3>{{ project().title }}</h3>
+      <p class="muted">{{ project().summary }}</p>
+      <ul class="tags" aria-label="Technologies">
+        @for (tag of project().tags; track tag) { <li>{{ tag }}</li> }
+      </ul>
+      <span class="read-link">Read case study</span>
+    </div>
+  </a>
+</article>

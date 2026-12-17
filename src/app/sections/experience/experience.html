@@ -1,0 +1,11 @@
+<section class="section shell ruled section-split" id="experience" tabindex="-1" aria-labelledby="experience-title">
+  <div><h2 id="experience-title">Experience<span class="text-accent">.</span></h2></div>
+  <article class="timeline">
+    <p class="eyebrow">{{ experience.period }} <span aria-hidden="true">/</span> {{ experience.location }}</p>
+    <h3>{{ experience.company }}</h3>
+    <p class="lead">{{ profile.role }}</p>
+    <ul class="work-list">
+      @for (highlight of experience.highlights; track highlight) { <li>{{ highlight }}</li> }
+    </ul>
+  </article>
+</section>
